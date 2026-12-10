@@ -1,63 +1,55 @@
-<div>
-  <a href="#">
-    <img width="100%" src="./assets/header.svg"/>
-  </a>
+<div align="center">
+  <img width="100%" src="./assets/systems-hero.svg" alt="bxvtr — Infrastructure engineering. Reliability by design.">
 </div>
 
-I build reliability-focused infrastructure and systems tooling around Linux, Kubernetes, automation, and observability. My work focuses on reproducible environments, explicit system boundaries, failure handling, and practical validation.
+## 01 / Selected engineering
 
+<a href="https://github.com/TradingChassis/infrastructure"><img width="100%" src="./assets/systems-infrastructure.svg" alt="TradingChassis Infrastructure — reproducible OCI and MicroK8s infrastructure"></a>
 
-## Featured Engineering Work
+<a href="https://github.com/TradingChassis/tradingchassis-ops-lab"><img width="49%" src="./assets/systems-ops.svg" alt="TradingChassis Ops Lab — operational reliability"></a>
+<a href="https://github.com/bxvtr/fedora-airvpn-killswitch"><img width="49%" src="./assets/systems-vpn.svg" alt="Fedora AirVPN Kill Switch — fail-closed networking"></a>
 
-**[TradingChassis Infrastructure](https://github.com/TradingChassis/infrastructure)**  
-Reproducible OCI/MicroK8s single-node infrastructure built around explicit ownership boundaries: Terraform provisions cloud resources, Ansible converges Linux host configuration and Kubernetes bootstrap, and Argo CD owns long-lived cluster state. Includes a live-validated clean-room deployment path, reboot/post-reboot convergence, OCI Vault-backed secret delivery, observability, and lifecycle validation.
+<details>
+<summary>Technical details &amp; additional engineering</summary>
 
-**[TradingChassis Ops Lab](https://github.com/TradingChassis/tradingchassis-ops-lab)**  
-Local-first operations and reliability lab built around reproducible, spec-driven workflows and artifact-backed operational evidence. Includes reconciliation checks, failure drills, runbooks, file-based safety controls, Prometheus/Grafana observability, and NautilusTrader-backed workflow integration focused on operational behavior.
+**TradingChassis Infrastructure** — Terraform provisions OCI resources, Ansible converges Linux and MicroK8s, Argo CD owns long-lived cluster state. Live-validated clean-room deployment, reboot convergence, OCI Vault-backed secrets, observability and lifecycle validation.
 
-**[Fedora AirVPN Kill Switch](https://github.com/bxvtr/fedora-airvpn-killswitch)**  
-Ansible and Bash automation for AirVPN WireGuard on Fedora using NetworkManager and firewalld, designed around fail-closed, leak-resistant behavior on the documented path. Includes installation/runtime tooling, layered validation, installed-state verification, and opt-in live lifecycle testing in disposable Fedora virtual machines.
+**TradingChassis Ops Lab** — Local-first, spec-driven operational workflows, artifact-backed evidence, reconciliation checks, failure drills, runbooks, file-based safety controls, Prometheus/Grafana and NautilusTrader integration.
 
+**Fedora AirVPN Kill Switch** — Ansible/Bash automation for AirVPN WireGuard with NetworkManager and firewalld; fail-closed, leak-resistant behavior on the documented path, layered validation, installed-state verification and opt-in live lifecycle tests in disposable Fedora VMs.
 
-## Additional Engineering Work
+**[OCI Secrets Store CSI Driver Provider — Oracle Fork](https://github.com/TradingChassis/oci-secrets-store-csi-driver-provider)** — AMD64/ARM64 packaging, GHCR publishing, CI guardrails and consumer integration for OCI Ampere, retaining upstream application logic.
 
-**[OCI Secrets Store CSI Driver Provider — Oracle Fork](https://github.com/TradingChassis/oci-secrets-store-csi-driver-provider)**  
-Focused upstream fork adding `linux/amd64` + `linux/arm64` container packaging, GHCR publishing, CI guardrails, and consumer integration while keeping the provider application logic upstream. The ARM64 build path was added to support the OCI Ampere environment used by TradingChassis Infrastructure.
+**[Timescale Access](https://github.com/bxvtr/timescale-access)** — Python tooling for PostgreSQL/TimescaleDB ingestion, hypertables, querying and local integration testing.
 
-**[Timescale Access](https://github.com/bxvtr/timescale-access)**  
-Python tooling around PostgreSQL/TimescaleDB for time-series ingestion, hypertable management, querying, and local integration testing.
+**Earlier architecture explorations (legacy):** [TradingChassis Core](https://github.com/TradingChassis/core) explored deterministic events, intents, policy admission and execution boundaries; [Core Runtime](https://github.com/TradingChassis/core-runtime) explored orchestration, backtesting, Argo/Kubernetes workflows, OCI artifacts and cached Kaniko builds.
 
+</details>
 
-## Earlier Architecture Explorations
+## 02 / Open source
 
-These repositories document an earlier custom-engine direction that was later marked legacy / architectural exploration.
+<a href="https://github.com/amaanx86/oci-prometheus-sd-proxy/pull/80"><img width="100%" src="./assets/systems-oss.svg" alt="Merged PR #80 — initial Kubernetes Helm chart MVP"></a>
 
-**[TradingChassis Core](https://github.com/TradingChassis/core)**  
-Deterministic event-driven decision-engine prototype exploring canonical events, intents, policy admission, execution control, and explicit runtime boundaries.
+[All external merged pull requests ↗](https://github.com/search?q=is%3Apr+author%3Abxvtr+-user%3Abxvtr+-user%3ATradingChassis+is%3Amerged&type=pullrequests)
 
-**[TradingChassis Core Runtime](https://github.com/TradingChassis/core-runtime)**  
-Runtime and orchestration prototype around Core with local backtesting, Argo/Kubernetes workflows, OCI artifact handling, and self-hosted container build workflows using cached Kaniko builds.
+<details>
+<summary>Contribution details</summary>
 
+Initial Kubernetes Helm chart MVP with configurable deployment, external secret integration, security defaults, health probes, validation and documentation; merged upstream and later evolved into the [production-ready Helm chart](https://github.com/amaanx86/oci-prometheus-sd-proxy/pull/88).
 
-## Open-Source Contributions
+</details>
 
-[**oci-prometheus-sd-proxy — Helm Chart**](https://github.com/amaanx86/oci-prometheus-sd-proxy/pull/80)  
-Contributed the initial Kubernetes Helm chart MVP with configurable deployment, external secret integration, security defaults, health probes, validation, and usage documentation; contribution merged upstream and later evolved into the [production-ready Helm chart](https://github.com/amaanx86/oci-prometheus-sd-proxy/pull/88).
+## 03 / Engineering principles
 
-[**View all external merged pull requests**](https://github.com/search?q=is%3Apr+author%3Abxvtr+-user%3Abxvtr+-user%3ATradingChassis+is%3Amerged&type=pullrequests)
+<img width="100%" src="./assets/systems-principles.svg" alt="Reproducibility, explicit boundaries, secure defaults, evidence-driven engineering">
 
+<details>
+<summary>How I work</summary>
 
-## How I Work
+I build reliability-focused infrastructure and systems tooling around Linux, Kubernetes, automation and observability. I prefer small, reviewable changes, explicit ownership boundaries, failure handling and validation that makes technical claims traceable to code or operational evidence. I distinguish static validation from live validation.
 
-I prefer small, reviewable changes, explicit ownership boundaries, and validation that makes technical claims traceable to code or operational evidence. I favor security-minded defaults and treat static validation separately from live validation.
+I use AI-assisted development extensively and review diffs, tests, system behavior and implementation decisions before treating changes as complete.
 
-I use AI-assisted development extensively and review diffs, tests, system behavior, and implementation decisions before treating changes as complete.
+</details>
 
-Deeper technical notes, design decisions, limitations, and implementation evidence are available in the [portfolio records](https://github.com/bxvtr/bxvtr/tree/main/portfolio).
-
-
-<div>
-  <a href="#">
-    <img width="100%" src="./assets/footer.svg"/>
-  </a>
-</div>
+<div align="center"><sub>B X V T R &nbsp; / &nbsp; S Y S T E M S</sub></div>
